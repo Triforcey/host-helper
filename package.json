@@ -1,0 +1,20 @@
+{
+  "name": "host-helper",
+  "version": "1.0.0",
+  "description": "An Electron app to easily manage a self-hosted website",
+  "homepage": "https://github.com/Triforcey/host-helper#readme",
+  "bugs": {
+    "url": "https://github.com/Triforcey/host-helper/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Triforcey/host-helper.git"
+  },
+  "license": "MIT",
+  "author": "JD Flamm",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
